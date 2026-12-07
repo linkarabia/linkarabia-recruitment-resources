@@ -32,14 +32,20 @@
       padding: 0 20px;
     }
 
+    /* Official LinkArabia logo */
     .brand {
-      font-size: 25px;
-      font-weight: bold;
-      letter-spacing: 0.5px;
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      line-height: 1;
     }
 
-    .brand span {
-      color: #f47721;
+    .brand img {
+      display: block;
+      width: auto;
+      height: 48px;
+      max-width: 100%;
+      object-fit: contain;
     }
 
     nav {
@@ -51,6 +57,10 @@
       text-decoration: none;
       margin-right: 22px;
       font-size: 14px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
     }
 
     .hero {
@@ -82,6 +92,10 @@
       border-radius: 5px;
       font-weight: bold;
       margin-top: 15px;
+    }
+
+    .button:hover {
+      background: #d65f12;
     }
 
     section {
@@ -148,6 +162,14 @@
     }
 
     @media (max-width: 600px) {
+      header {
+        padding: 18px 15px;
+      }
+
+      .brand img {
+        height: 40px;
+      }
+
       .hero {
         padding: 45px 20px;
       }
@@ -168,7 +190,19 @@
 
   <header>
     <div class="container">
-      <div class="brand">Link<span>Arabia</span></div>
+
+      <a class="brand"
+         href="https://linkarabiapk.com/"
+         aria-label="LinkArabia Official Website">
+
+        <img
+          src="https://linkarabiapk.com/wp-content/uploads/2026/11/logoweb.webp"
+          alt="LinkArabia Official Logo"
+          width="220"
+          height="48"
+        >
+
+      </a>
 
       <nav>
         <a href="#about">About</a>
@@ -182,6 +216,7 @@
 
     <section class="hero">
       <div class="container">
+
         <h1>Recruitment Resources for International Employers</h1>
 
         <p>
@@ -194,11 +229,13 @@
            href="https://linkarabiapk.com/">
           Visit LinkArabia
         </a>
+
       </div>
     </section>
 
     <section id="about">
       <div class="container">
+
         <h2>Recruitment and Manpower Resources</h2>
 
         <p class="intro">
@@ -213,11 +250,13 @@
           recruitment professionals, and candidates interested in
           international employment opportunities.
         </p>
+
       </div>
     </section>
 
     <section id="resources">
       <div class="container">
+
         <h2>Explore Recruitment Resources</h2>
 
         <div class="resources">
@@ -269,6 +308,7 @@
 
     <section class="about">
       <div class="container">
+
         <h2>About LinkArabia</h2>
 
         <p>
@@ -287,12 +327,14 @@
            href="https://linkarabiapk.com/">
           LinkArabia Official Website
         </a>
+
       </div>
     </section>
 
   </main>
 
   <footer>
+
     <p>
       © 2026 LinkArabia Recruitment Resources
     </p>
@@ -302,8 +344,8 @@
         linkarabiapk.com
       </a>
     </p>
+
   </footer>
 
 </body>
 </html>
-
