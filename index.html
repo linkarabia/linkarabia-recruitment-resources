@@ -2,350 +2,531 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Explore overseas recruitment, manpower sourcing, and employment resources from LinkArabia, a recruitment agency in Pakistan.">
-  <title>LinkArabia | Recruitment Resources from Pakistan</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+    <meta name="description" content="Explore LinkArabia's recruitment services, industries, company information, and international manpower recruitment solutions from Pakistan.">
 
-    body {
-      margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #f5f7fa;
-      color: #263244;
-      line-height: 1.7;
-    }
+    <title>LinkArabia | International Recruitment Resources</title>
 
-    header {
-      background: #17263c;
-      color: #ffffff;
-      padding: 22px 20px;
-    }
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-    .container {
-      max-width: 1100px;
-      margin: auto;
-      padding: 0 20px;
-    }
+        :root {
+            --navy: #17263c;
+            --orange: #f47721;
+            --dark-orange: #d96513;
+            --text: #263244;
+            --muted: #536579;
+            --background: #f5f7fa;
+            --white: #ffffff;
+            --border: #dce2e8;
+        }
 
-    /* Official LinkArabia logo */
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      text-decoration: none;
-      line-height: 1;
-    }
+        html {
+            scroll-behavior: smooth;
+        }
 
-    .brand img {
-      display: block;
-      width: auto;
-      height: 48px;
-      max-width: 100%;
-      object-fit: contain;
-    }
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+        }
 
-    nav {
-      margin-top: 12px;
-    }
+        a {
+            color: inherit;
+        }
 
-    nav a {
-      color: #ffffff;
-      text-decoration: none;
-      margin-right: 22px;
-      font-size: 14px;
-    }
+        .container {
+            width: min(1200px, 92%);
+            margin: 0 auto;
+        }
 
-    nav a:hover {
-      text-decoration: underline;
-    }
+        /* HEADER */
 
-    .hero {
-      background: #ffffff;
-      padding: 70px 20px;
-      border-bottom: 4px solid #f47721;
-    }
+        header {
+            background: var(--navy);
+            color: var(--white);
+            padding: 20px 0;
+        }
 
-    .hero h1 {
-      font-size: 42px;
-      line-height: 1.2;
-      max-width: 800px;
-      margin: 0 0 20px;
-      color: #17263c;
-    }
+        .header-inner {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
 
-    .hero p {
-      max-width: 760px;
-      font-size: 18px;
-      color: #536174;
-    }
+        .logo {
+            display: inline-flex;
+            align-items: center;
+            width: fit-content;
+        }
 
-    .button {
-      display: inline-block;
-      background: #f47721;
-      color: #ffffff;
-      text-decoration: none;
-      padding: 13px 22px;
-      border-radius: 5px;
-      font-weight: bold;
-      margin-top: 15px;
-    }
+        .logo img {
+            display: block;
+            width: 210px;
+            max-width: 100%;
+            height: auto;
+        }
 
-    .button:hover {
-      background: #d65f12;
-    }
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 28px;
+        }
 
-    section {
-      padding: 50px 0;
-    }
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            font-size: 16px;
+            transition: color 0.2s ease;
+        }
 
-    h2 {
-      color: #17263c;
-      font-size: 30px;
-      margin-top: 0;
-    }
+        nav a:hover {
+            color: var(--orange);
+        }
 
-    .intro {
-      max-width: 800px;
-    }
+        /* HERO */
 
-    .resources {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 22px;
-      margin-top: 30px;
-    }
+        .hero {
+            background: var(--white);
+            padding: 100px 0;
+            border-bottom: 5px solid var(--orange);
+        }
 
-    .card {
-      background: #ffffff;
-      padding: 25px;
-      border-radius: 8px;
-      border: 1px solid #e2e7ed;
-    }
+        .hero h1 {
+            color: var(--navy);
+            font-size: clamp(34px, 5vw, 58px);
+            line-height: 1.2;
+            max-width: 900px;
+            margin-bottom: 28px;
+        }
 
-    .card h3 {
-      margin-top: 0;
-      color: #17263c;
-    }
+        .hero p {
+            color: var(--muted);
+            font-size: clamp(18px, 2vw, 24px);
+            max-width: 1000px;
+            margin-bottom: 35px;
+        }
 
-    .card a {
-      color: #d65f12;
-      font-weight: bold;
-      text-decoration: none;
-    }
+        .button {
+            display: inline-block;
+            background: var(--orange);
+            color: var(--white);
+            text-decoration: none;
+            padding: 16px 30px;
+            border-radius: 7px;
+            font-weight: bold;
+            font-size: 18px;
+            transition: background 0.2s ease;
+        }
 
-    .card a:hover {
-      text-decoration: underline;
-    }
+        .button:hover {
+            background: var(--dark-orange);
+        }
 
-    .about {
-      background: #eaf0f6;
-    }
+        /* INTRODUCTION */
 
-    .about p {
-      max-width: 850px;
-    }
+        .intro {
+            padding: 75px 0 35px;
+        }
 
-    footer {
-      background: #17263c;
-      color: #dce4ed;
-      padding: 30px 20px;
-      text-align: center;
-      font-size: 14px;
-    }
+        .section-heading {
+            color: var(--navy);
+            font-size: clamp(28px, 4vw, 42px);
+            line-height: 1.25;
+            margin-bottom: 25px;
+        }
 
-    footer a {
-      color: #ffffff;
-    }
+        .intro p {
+            font-size: 19px;
+            margin-bottom: 20px;
+            max-width: 1100px;
+        }
 
-    @media (max-width: 600px) {
-      header {
-        padding: 18px 15px;
-      }
+        /* RESOURCE CARDS */
 
-      .brand img {
-        height: 40px;
-      }
+        .resources {
+            padding: 60px 0 85px;
+        }
 
-      .hero {
-        padding: 45px 20px;
-      }
+        .resource-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 28px;
+            margin-top: 45px;
+        }
 
-      .hero h1 {
-        font-size: 32px;
-      }
+        .resource-card {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 35px;
+            min-height: 310px;
+            transition: transform 0.2s ease,
+                        box-shadow 0.2s ease;
+        }
 
-      nav a {
-        display: inline-block;
-        margin-bottom: 8px;
-      }
-    }
-  </style>
+        .resource-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 28px rgba(23, 38, 60, 0.08);
+        }
+
+        .resource-card h3 {
+            color: var(--navy);
+            font-size: 25px;
+            line-height: 1.4;
+            margin-bottom: 22px;
+        }
+
+        .resource-card p {
+            font-size: 18px;
+            margin-bottom: 25px;
+            color: var(--text);
+        }
+
+        .resource-link {
+            margin-top: auto;
+            color: var(--dark-orange);
+            font-size: 19px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .resource-link:hover {
+            text-decoration: underline;
+        }
+
+        /* ABOUT */
+
+        .about {
+            background: #e8eff7;
+            padding: 75px 0;
+        }
+
+        .about p {
+            font-size: 19px;
+            margin-bottom: 20px;
+            max-width: 1100px;
+        }
+
+        .about .button {
+            margin-top: 15px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: var(--navy);
+            color: var(--white);
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        footer p {
+            margin-bottom: 12px;
+            font-size: 16px;
+        }
+
+        footer a {
+            color: var(--white);
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 700px) {
+            .hero {
+                padding: 65px 0;
+            }
+
+            .resource-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .resource-card {
+                padding: 28px;
+                min-height: auto;
+            }
+
+            .resource-card h3 {
+                font-size: 23px;
+            }
+
+            nav {
+                gap: 18px;
+            }
+
+            .intro,
+            .resources,
+            .about {
+                padding-top: 50px;
+                padding-bottom: 50px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-  <header>
-    <div class="container">
+    <!-- HEADER -->
 
-      <a class="brand"
-         href="https://linkarabiapk.com/"
-         aria-label="LinkArabia Official Website">
+    <header>
+        <div class="container header-inner">
 
-        <img
-          src="https://linkarabiapk.com/wp-content/uploads/2026/11/logoweb.webp"
-          alt="LinkArabia Official Logo"
-          width="220"
-          height="48"
-        >
+            <a class="logo"
+               href="https://linkarabiapk.com/"
+               aria-label="LinkArabia Official Website">
 
-      </a>
+                <img
+                    src="https://linkarabiapk.com/wp-content/uploads/2026/11/logoweb.webp"
+                    alt="LinkArabia Recruitment Agency in Pakistan"
+                    width="210"
+                    height="60"
+                >
 
-      <nav>
-        <a href="#about">About</a>
-        <a href="#resources">Recruitment Resources</a>
-        <a href="https://linkarabiapk.com/">Official Website</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-
-    <section class="hero">
-      <div class="container">
-
-        <h1>Recruitment Resources for International Employers</h1>
-
-        <p>
-          Explore practical information about overseas recruitment,
-          manpower sourcing, candidate selection, and international
-          employment from Pakistan.
-        </p>
-
-        <a class="button"
-           href="https://linkarabiapk.com/">
-          Visit LinkArabia
-        </a>
-
-      </div>
-    </section>
-
-    <section id="about">
-      <div class="container">
-
-        <h2>Recruitment and Manpower Resources</h2>
-
-        <p class="intro">
-          International employers need reliable information when
-          recruiting workers from overseas. This resource hub introduces
-          recruitment processes, candidate sourcing, skills assessment,
-          and considerations for hiring manpower from Pakistan.
-        </p>
-
-        <p class="intro">
-          Our aim is to provide useful information for employers,
-          recruitment professionals, and candidates interested in
-          international employment opportunities.
-        </p>
-
-      </div>
-    </section>
-
-    <section id="resources">
-      <div class="container">
-
-        <h2>Explore Recruitment Resources</h2>
-
-        <div class="resources">
-
-          <article class="card">
-            <h3>Recruitment Agencies in Pakistan</h3>
-
-            <p>
-              Learn about recruitment agencies, their services,
-              and considerations for selecting a recruitment partner
-              in Pakistan.
-            </p>
-
-            <a href="recruitment-agencies-in-pakistan.md">
-              Read the recruitment guide →
             </a>
-          </article>
 
-          <article class="card">
-            <h3>Overseas Manpower Recruitment</h3>
+            <nav aria-label="Main navigation">
 
-            <p>
-              Explore the basic stages of international manpower
-              recruitment, from candidate sourcing to selection
-              and documentation.
-            </p>
+                <a href="#about">About</a>
 
-            <a href="https://linkarabiapk.com/">
-              Explore recruitment services →
-            </a>
-          </article>
+                <a href="#resources">Recruitment Resources</a>
 
-          <article class="card">
-            <h3>International Recruitment Services</h3>
+                <a href="https://linkarabiapk.com/">
+                    Official Website
+                </a>
 
-            <p>
-              Discover recruitment and manpower sourcing services
-              for employers seeking workers from Pakistan.
-            </p>
-
-            <a href="https://linkarabiapk.com/">
-              Visit LinkArabia →
-            </a>
-          </article>
+            </nav>
 
         </div>
-      </div>
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero">
+        <div class="container">
+
+            <h1>
+                Recruitment Resources for
+                International Employers
+            </h1>
+
+            <p>
+                Explore practical information about overseas
+                recruitment, manpower sourcing, candidate
+                selection, and international employment
+                from Pakistan.
+            </p>
+
+            <a
+                class="button"
+                href="https://linkarabiapk.com/"
+            >
+                Visit LinkArabia
+            </a>
+
+        </div>
     </section>
 
-    <section class="about">
-      <div class="container">
+    <!-- INTRODUCTION -->
 
-        <h2>About LinkArabia</h2>
+    <section class="intro">
+        <div class="container">
 
-        <p>
-          LinkArabia is a recruitment agency in Pakistan providing
-          manpower sourcing and overseas employment services.
-          The company supports employers with candidate sourcing,
-          recruitment coordination, and related employment services.
-        </p>
+            <h2 class="section-heading">
+                Recruitment and Manpower Resources
+            </h2>
 
-        <p>
-          Employers can learn more about the company and its services
-          through the official website.
-        </p>
+            <p>
+                International employers need reliable information
+                when recruiting workers from overseas. This
+                resource hub introduces recruitment processes,
+                candidate sourcing, skills assessment, and
+                considerations for hiring manpower from Pakistan.
+            </p>
 
-        <a class="button"
-           href="https://linkarabiapk.com/">
-          LinkArabia Official Website
-        </a>
+            <p>
+                Our aim is to provide useful information for
+                employers, recruitment professionals, and
+                candidates interested in international
+                employment opportunities.
+            </p>
 
-      </div>
+        </div>
     </section>
 
-  </main>
+    <!-- RESOURCE CARDS -->
 
-  <footer>
+    <section class="resources" id="resources">
+        <div class="container">
 
-    <p>
-      © 2026 LinkArabia Recruitment Resources
-    </p>
+            <h2 class="section-heading">
+                Explore LinkArabia Resources
+            </h2>
 
-    <p>
-      <a href="https://linkarabiapk.com/">
-        linkarabiapk.com
-      </a>
-    </p>
+            <div class="resource-grid">
 
-  </footer>
+                <!-- ABOUT LINKARABIA -->
+
+                <article class="resource-card">
+
+                    <h3>
+                        About LinkArabia
+                    </h3>
+
+                    <p>
+                        Learn about LinkArabia, our recruitment
+                        expertise, company background, and
+                        commitment to connecting international
+                        employers with qualified Pakistani
+                        manpower.
+                    </p>
+
+                    <a
+                        class="resource-link"
+                        href="https://linkarabiapk.com/about-us/"
+                    >
+                        Discover LinkArabia →
+                    </a>
+
+                </article>
+
+                <!-- SERVICES -->
+
+                <article class="resource-card">
+
+                    <h3>
+                        Recruitment & Manpower Services
+                    </h3>
+
+                    <p>
+                        Explore our overseas recruitment,
+                        bulk manpower sourcing, skills testing,
+                        employment services, and workforce
+                        solutions for international employers.
+                    </p>
+
+                    <a
+                        class="resource-link"
+                        href="https://linkarabiapk.com/services/"
+                    >
+                        Explore Our Services →
+                    </a>
+
+                </article>
+
+                <!-- INDUSTRIES -->
+
+                <article class="resource-card">
+
+                    <h3>
+                        Industries We Serve
+                    </h3>
+
+                    <p>
+                        Discover recruitment solutions for
+                        construction, oil and gas, healthcare,
+                        hospitality, manufacturing, logistics,
+                        aviation, and other industries.
+                    </p>
+
+                    <a
+                        class="resource-link"
+                        href="https://linkarabiapk.com/industries/"
+                    >
+                        Explore Industry Expertise →
+                    </a>
+
+                </article>
+
+                <!-- CONTACT -->
+
+                <article class="resource-card">
+
+                    <h3>
+                        Contact LinkArabia
+                    </h3>
+
+                    <p>
+                        Connect with our recruitment team to
+                        discuss your manpower requirements,
+                        recruitment projects, candidate sourcing,
+                        and international workforce needs.
+                    </p>
+
+                    <a
+                        class="resource-link"
+                        href="https://linkarabiapk.com/contact-us/"
+                    >
+                        Contact Our Team →
+                    </a>
+
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about" id="about">
+        <div class="container">
+
+            <h2 class="section-heading">
+                About LinkArabia
+            </h2>
+
+            <p>
+                LinkArabia is a recruitment agency in Pakistan
+                providing manpower sourcing and overseas
+                employment services to international employers.
+                Our recruitment solutions support candidate
+                sourcing, recruitment coordination, skills
+                assessment, and workforce deployment.
+            </p>
+
+            <p>
+                Employers can learn more about our company,
+                services, and recruitment capabilities through
+                our official website.
+            </p>
+
+            <a
+                class="button"
+                href="https://linkarabiapk.com/about-us/"
+            >
+                Learn More About LinkArabia
+            </a>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+        <div class="container">
+
+            <p>
+                © 2026 LinkArabia Recruitment Resources
+            </p>
+
+            <p>
+                <a href="https://linkarabiapk.com/">
+                    linkarabiapk.com
+                </a>
+            </p>
+
+        </div>
+    </footer>
 
 </body>
 </html>
